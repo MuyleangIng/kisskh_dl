@@ -1,0 +1,14 @@
+# Ignore Instagram folder
+instagram/
+
+# Ignore TikTok downloads
+tiktok_downloads/
+
+# Ignore TikTok videos
+tiktok_videos/
+
+# Ignore virtual environment
+venv/
+
+# Ignore video folder
+video/

@@ -5,9 +5,9 @@ from urllib.parse import urlparse
 from bs4 import BeautifulSoup
 
 # ========= EDIT THESE =========
-JSON_PATH = "video.json"  # your uploaded JSON
+JSON_PATH = "/Users/ingmuyleang/Downloads/kisskh_dl/vidoe.json"  # your uploaded JSON
 PAGE_URL_TEMPLATE = "https://kissdl.eu/Download?id={id}&token={token}"
-GLOBAL_TOKEN = "yourtoken"
+GLOBAL_TOKEN = "eyJhbGciOiJSUzI1NiIsImtpZCI6ImUzZWU3ZTAyOGUzODg1YTM0NWNlMDcwNTVmODQ2ODYyMjU1YTcwNDYiLCJ0eXAiOiJKV1QifQ.eyJuYW1lIjoibXV5bGVhbmcgaW5nIiwicGljdHVyZSI6Imh0dHBzOi8vbGgzLmdvb2dsZXVzZXJjb250ZW50LmNvbS9hL0FDZzhvY0xELUFXX2ZCd0xsVWI4THc4WVVJQlVwOHZreUEyY1ZCc3lDcjdiSDNERXplaz1zOTYtYyIsImlzcyI6Imh0dHBzOi8vc2VjdXJldG9rZW4uZ29vZ2xlLmNvbS9raXNza2gtZGRjZTgiLCJhdWQiOiJraXNza2gtZGRjZTgiLCJhdXRoX3RpbWUiOjE3NTc5ODI2OTgsInVzZXJfaWQiOiJMdko5ZmhrUWNjWUU5ZXpGMnZVaDRyRXhFM0YzIiwic3ViIjoiTHZKOWZoa1FjY1lFOWV6RjJ2VWg0ckV4RTNGMyIsImlhdCI6MTc1Nzk4MjY5OCwiZXhwIjoxNzU3OTg2Mjk4LCJmaXJlYmFzZSI6eyJpZGVudGl0aWVzIjp7Imdvb2dsZS5jb20iOlsiMTAyMDk4NDIzMDIwODU3OTYyMTA5Il19LCJzaWduX2luX3Byb3ZpZGVyIjoiZ29vZ2xlLmNvbSJ9fQ.CNc-kt_75Ck0kNZ3sN41BaTHVj15oeeeYBbDRr1KnQVIv2R-LIWU0y4ZVg2rBvAk9FfBpHsF5a540LXU77GcDrHbqJoUvbLOX0OY9S8XXN-Jz5uEXmmLYplG38Qi-xFIW4qX5kVLUZeD3mFX30Ova_7fRiXX5EaoNIZVyWQhsbY1MEERbSQuLIHhEdxDTGoRNDpZN-v_rCQ5jMXzqzv_LfhLCvzpHaGMdN4FXsUiGhVmYh4MwVThRNCKbS5tdGCuFdEeJ9gmSSac0Cp2DYu9e0GFoaYEs4LSRKvyENzv4Cx1PI5iPM_qEQGyicPjNQPMKxsO-vtNXOP73IyDkTy0gg"
 OUT_CSV = "episode_filenames.csv"
 DOWNLOAD_DIR = "downloads"   # where files will be saved
 USE_RANGE = True
