@@ -1,0 +1,515 @@
+{
+  "franchise": "Haikyuu!!",
+  "items": [
+    {
+      "kind": "season",
+      "title": "Haikyuu!!",
+      "id": 1348,
+      "releaseDate": "2021-08-21T13:30:09",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://occ-0-92-1722.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT6GuBGMW0yFOt2W8qCc7UbOakeCwTECaHDmp2EdxWVLlEmfzjDw-jOJNRQz3ofJgQx2PX2Zmc_uF1ZRzSZ4sPFv2wce.jpg?r=18e",
+      "episodesCount": 25,
+      "episodes": [
+        {
+          "id": 38986,
+          "number": 1.0,
+          "sub": 0
+        },
+        {
+          "id": 38963,
+          "number": 2.0,
+          "sub": 0
+        },
+        {
+          "id": 38964,
+          "number": 3.0,
+          "sub": 0
+        },
+        {
+          "id": 38965,
+          "number": 4.0,
+          "sub": 0
+        },
+        {
+          "id": 38966,
+          "number": 5.0,
+          "sub": 0
+        },
+        {
+          "id": 38967,
+          "number": 6.0,
+          "sub": 0
+        },
+        {
+          "id": 38968,
+          "number": 7.0,
+          "sub": 0
+        },
+        {
+          "id": 38969,
+          "number": 8.0,
+          "sub": 0
+        },
+        {
+          "id": 38970,
+          "number": 9.0,
+          "sub": 0
+        },
+        {
+          "id": 38971,
+          "number": 10.0,
+          "sub": 0
+        },
+        {
+          "id": 38972,
+          "number": 11.0,
+          "sub": 0
+        },
+        {
+          "id": 38973,
+          "number": 12.0,
+          "sub": 0
+        },
+        {
+          "id": 38974,
+          "number": 13.0,
+          "sub": 0
+        },
+        {
+          "id": 38975,
+          "number": 14.0,
+          "sub": 0
+        },
+        {
+          "id": 38976,
+          "number": 15.0,
+          "sub": 0
+        },
+        {
+          "id": 38977,
+          "number": 16.0,
+          "sub": 0
+        },
+        {
+          "id": 38978,
+          "number": 17.0,
+          "sub": 0
+        },
+        {
+          "id": 38979,
+          "number": 18.0,
+          "sub": 0
+        },
+        {
+          "id": 38980,
+          "number": 19.0,
+          "sub": 0
+        },
+        {
+          "id": 38981,
+          "number": 20.0,
+          "sub": 0
+        },
+        {
+          "id": 38982,
+          "number": 21.0,
+          "sub": 0
+        },
+        {
+          "id": 38983,
+          "number": 22.0,
+          "sub": 0
+        },
+        {
+          "id": 38984,
+          "number": 23.0,
+          "sub": 0
+        },
+        {
+          "id": 38985,
+          "number": 24.0,
+          "sub": 0
+        },
+        {
+          "id": 38987,
+          "number": 25.0,
+          "sub": 0
+        }
+      ],
+      "season": 1
+    },
+    {
+      "kind": "season",
+      "title": "Haikyuu!! Second Season",
+      "id": 1349,
+      "releaseDate": "2021-08-21T13:30:09",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://www.themoviedb.org/t/p/w1066_and_h600_bestv2/2nx97imEpc9Cts46rh5J0aTQQNS.jpg",
+      "episodesCount": 25,
+      "episodes": [
+        {
+          "id": 39011,
+          "number": 1.0,
+          "sub": 0
+        },
+        {
+          "id": 38988,
+          "number": 2.0,
+          "sub": 0
+        },
+        {
+          "id": 38989,
+          "number": 3.0,
+          "sub": 0
+        },
+        {
+          "id": 38990,
+          "number": 4.0,
+          "sub": 0
+        },
+        {
+          "id": 38991,
+          "number": 5.0,
+          "sub": 0
+        },
+        {
+          "id": 38992,
+          "number": 6.0,
+          "sub": 0
+        },
+        {
+          "id": 38993,
+          "number": 7.0,
+          "sub": 0
+        },
+        {
+          "id": 38994,
+          "number": 8.0,
+          "sub": 0
+        },
+        {
+          "id": 38995,
+          "number": 9.0,
+          "sub": 0
+        },
+        {
+          "id": 38996,
+          "number": 10.0,
+          "sub": 0
+        },
+        {
+          "id": 38997,
+          "number": 11.0,
+          "sub": 0
+        },
+        {
+          "id": 38998,
+          "number": 12.0,
+          "sub": 0
+        },
+        {
+          "id": 38999,
+          "number": 13.0,
+          "sub": 0
+        },
+        {
+          "id": 39000,
+          "number": 14.0,
+          "sub": 0
+        },
+        {
+          "id": 39001,
+          "number": 15.0,
+          "sub": 0
+        },
+        {
+          "id": 39002,
+          "number": 16.0,
+          "sub": 0
+        },
+        {
+          "id": 39003,
+          "number": 17.0,
+          "sub": 0
+        },
+        {
+          "id": 39004,
+          "number": 18.0,
+          "sub": 0
+        },
+        {
+          "id": 39005,
+          "number": 19.0,
+          "sub": 0
+        },
+        {
+          "id": 39006,
+          "number": 20.0,
+          "sub": 0
+        },
+        {
+          "id": 39007,
+          "number": 21.0,
+          "sub": 0
+        },
+        {
+          "id": 39008,
+          "number": 22.0,
+          "sub": 0
+        },
+        {
+          "id": 39009,
+          "number": 23.0,
+          "sub": 0
+        },
+        {
+          "id": 39010,
+          "number": 24.0,
+          "sub": 0
+        },
+        {
+          "id": 39012,
+          "number": 25.0,
+          "sub": 0
+        }
+      ],
+      "season": 2
+    },
+    {
+      "kind": "season",
+      "title": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou",
+      "id": 1567,
+      "releaseDate": "2021-08-21T13:30:09",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://3.bp.blogspot.com/-QIVt2_jKRn0/W-2etzmZfKI/AAAAAAAAAj4/kF7_u2_g2oE7v2CWs3RgNqGStyuZr_-BACLcBGAs/s1600/maxresdefault%2B%25281%2529.jpg",
+      "episodesCount": 10,
+      "episodes": [
+        {
+          "id": 43246,
+          "number": 1.0,
+          "sub": 0
+        },
+        {
+          "id": 43245,
+          "number": 2.0,
+          "sub": 0
+        },
+        {
+          "id": 43244,
+          "number": 3.0,
+          "sub": 0
+        },
+        {
+          "id": 43243,
+          "number": 4.0,
+          "sub": 0
+        },
+        {
+          "id": 43242,
+          "number": 5.0,
+          "sub": 0
+        },
+        {
+          "id": 43241,
+          "number": 6.0,
+          "sub": 0
+        },
+        {
+          "id": 43240,
+          "number": 7.0,
+          "sub": 0
+        },
+        {
+          "id": 43239,
+          "number": 8.0,
+          "sub": 0
+        },
+        {
+          "id": 43238,
+          "number": 9.0,
+          "sub": 0
+        },
+        {
+          "id": 43237,
+          "number": 10.0,
+          "sub": 0
+        }
+      ],
+      "season": 3
+    },
+    {
+      "kind": "season",
+      "title": "Haikyuu!!: To the Top",
+      "id": 1350,
+      "releaseDate": "2021-08-21T13:30:09",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://i0.wp.com/animeeverything.online/wp-content/uploads/2021/01/haikyuu-to-the-top-season-2-quotes.jpg?fit=1280%2C720&ssl=1",
+      "episodesCount": 13,
+      "episodes": [
+        {
+          "id": 39025,
+          "number": 1.0,
+          "sub": 0
+        },
+        {
+          "id": 39024,
+          "number": 2.0,
+          "sub": 0
+        },
+        {
+          "id": 39023,
+          "number": 3.0,
+          "sub": 0
+        },
+        {
+          "id": 39022,
+          "number": 4.0,
+          "sub": 0
+        },
+        {
+          "id": 39021,
+          "number": 5.0,
+          "sub": 0
+        },
+        {
+          "id": 39020,
+          "number": 6.0,
+          "sub": 0
+        },
+        {
+          "id": 39019,
+          "number": 7.0,
+          "sub": 0
+        },
+        {
+          "id": 39018,
+          "number": 8.0,
+          "sub": 0
+        },
+        {
+          "id": 39017,
+          "number": 9.0,
+          "sub": 0
+        },
+        {
+          "id": 39016,
+          "number": 10.0,
+          "sub": 0
+        },
+        {
+          "id": 39015,
+          "number": 11.0,
+          "sub": 0
+        },
+        {
+          "id": 39014,
+          "number": 12.0,
+          "sub": 0
+        },
+        {
+          "id": 39013,
+          "number": 13.0,
+          "sub": 0
+        }
+      ],
+      "season": 4,
+      "part": 1
+    },
+    {
+      "kind": "season",
+      "title": "Haikyuu!!: To the Top 2nd Season",
+      "id": 1564,
+      "releaseDate": "2021-08-21T13:30:09",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://media.themoviedb.org/t/p/w1000_and_h563_face/2nx97imEpc9Cts46rh5J0aTQQNS.jpg",
+      "episodesCount": 12,
+      "episodes": [
+        {
+          "id": 43224,
+          "number": 1.0,
+          "sub": 0
+        },
+        {
+          "id": 43223,
+          "number": 2.0,
+          "sub": 0
+        },
+        {
+          "id": 43222,
+          "number": 3.0,
+          "sub": 0
+        },
+        {
+          "id": 43221,
+          "number": 4.0,
+          "sub": 0
+        },
+        {
+          "id": 43220,
+          "number": 5.0,
+          "sub": 0
+        },
+        {
+          "id": 43219,
+          "number": 6.0,
+          "sub": 0
+        },
+        {
+          "id": 43218,
+          "number": 7.0,
+          "sub": 0
+        },
+        {
+          "id": 43217,
+          "number": 8.0,
+          "sub": 0
+        },
+        {
+          "id": 43216,
+          "number": 9.0,
+          "sub": 0
+        },
+        {
+          "id": 43215,
+          "number": 10.0,
+          "sub": 0
+        },
+        {
+          "id": 43214,
+          "number": 11.0,
+          "sub": 0
+        },
+        {
+          "id": 43213,
+          "number": 12.0,
+          "sub": 0
+        }
+      ],
+      "season": 4,
+      "part": 2
+    },
+    {
+      "kind": "movie",
+      "title": "Haikyuu!! Movie: Gomisuteba no Kessen - Haikyu!! Movie: The Dumpster Battle",
+      "id": 9773,
+      "releaseDate": "2024-10-30T21:25:38",
+      "status": "Completed",
+      "type": "Anime",
+      "thumbnail": "https://media.themoviedb.org/t/p/w1000_and_h563_face/nqsLANIEa1h5lr7GPxWHjqbA26H.jpg",
+      "episodesCount": 1,
+      "episodes": [
+        {
+          "id": 167126,
+          "number": 1.0,
+          "sub": 0
+        }
+      ],
+      "movie": 1
+    }
+  ]
+}

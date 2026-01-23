@@ -1,62 +1,532 @@
 {
-    "description": "Yeon Ji Yeong is a French chef with a cheerful yet strong personality. On the day she wins the best cooking competition in France, Ji Yeong suddenly ends up in the Joseon Dynasty. Instead of the Michelin 3-star bistro in Paris where she was offered the job as head chef, she meets the worst tyrant and has to prepare fusion royal cuisine for him.\r\n\r\nLee Heon is the king of Joseon and the owner of the restaurant where Ji Yeong works. Lee Heon, the worst tyrant who has wielded absolute power since becoming king, possesses an absolute sense of taste whose tongue is so sensitive that it can sense the changes in the taste of food depending on the weather. He accidentally meets the ghost woman, Ji Yeong, and falls in love with her food, so he lets her into the palace.\r\n\r\nKang Mok Ju is a greedy person who has been granted the favor of Lee Heon and has risen to the position of a long-time concubine, adding tension to the relationship between Yeon Ji Yeong and Lee Heon. Mok Ju, who has become the king's concubine due to her beauty and talent, is someone who hides her endless ambition for power.\r\n\r\nPrince Je Seon is a member of the royal family of Joseon. Prince Je Seon, the most powerful political enemy of King Lee Heon, has a cruel nature where getting rid of people he doesn't like is easier than drinking water. After the death of his father, he acts as a vagabond to save his life, but he is always looking for a chance to drive out Lee Heon and become king.\r\n",
-    "releaseDate": "2025-07-24T17:00:00",
+    "description": "A chance event triggered Shouyou Hinata's love for volleyball. His club had no members, but somehow persevered and finally made it into its very first and final regular match of middle school, where it was steamrolled by Tobio Kageyama, a superstar player known as \"King of the Court.\" Vowing revenge, Hinata applied to the Karasuno High School volleyball club... only to come face-to-face with his hated rival, Kageyama!",
+    "releaseDate": "2021-08-21T13:30:09",
     "trailer": "",
-    "country": "South Korea",
-    "status": "Ongoing",
-    "type": "TVSeries",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
     "nextEpDateID": 0,
     "episodes": [
         {
-            "id": 192798,
+            "id": 38987,
+            "number": 25.0,
+            "sub": 0
+        },
+        {
+            "id": 38985,
+            "number": 24.0,
+            "sub": 0
+        },
+        {
+            "id": 38984,
+            "number": 23.0,
+            "sub": 0
+        },
+        {
+            "id": 38983,
+            "number": 22.0,
+            "sub": 0
+        },
+        {
+            "id": 38982,
+            "number": 21.0,
+            "sub": 0
+        },
+        {
+            "id": 38981,
+            "number": 20.0,
+            "sub": 0
+        },
+        {
+            "id": 38980,
+            "number": 19.0,
+            "sub": 0
+        },
+        {
+            "id": 38979,
+            "number": 18.0,
+            "sub": 0
+        },
+        {
+            "id": 38978,
+            "number": 17.0,
+            "sub": 0
+        },
+        {
+            "id": 38977,
+            "number": 16.0,
+            "sub": 0
+        },
+        {
+            "id": 38976,
+            "number": 15.0,
+            "sub": 0
+        },
+        {
+            "id": 38975,
+            "number": 14.0,
+            "sub": 0
+        },
+        {
+            "id": 38974,
+            "number": 13.0,
+            "sub": 0
+        },
+        {
+            "id": 38973,
+            "number": 12.0,
+            "sub": 0
+        },
+        {
+            "id": 38972,
+            "number": 11.0,
+            "sub": 0
+        },
+        {
+            "id": 38971,
+            "number": 10.0,
+            "sub": 0
+        },
+        {
+            "id": 38970,
             "number": 9.0,
             "sub": 0
         },
         {
-            "id": 192721,
+            "id": 38969,
             "number": 8.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 192272,
+            "id": 38968,
             "number": 7.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 192209,
+            "id": 38967,
             "number": 6.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 191849,
+            "id": 38966,
             "number": 5.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 191765,
+            "id": 38965,
             "number": 4.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 191244,
+            "id": 38964,
             "number": 3.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 191139,
+            "id": 38963,
             "number": 2.0,
-            "sub": 5
+            "sub": 0
         },
         {
-            "id": 191137,
+            "id": 38986,
             "number": 1.0,
-            "sub": 5
+            "sub": 0
         }
     ],
-    "episodesCount": 9,
+    "episodesCount": 25,
     "label": null,
     "favoriteID": 0,
-    "thumbnail": "https://image-7wk.pages.dev/bd5645a1-610b-407f-86d4-202f310f82dd.jpg",
-    "id": 11234,
-    "title": "Bon Appetit, Your Majesty"
+    "thumbnail": "https://occ-0-92-1722.1.nflxso.net/dnm/api/v6/6AYY37jfdO6hpXcMjf9Yu5cnmO0/AAAABT6GuBGMW0yFOt2W8qCc7UbOakeCwTECaHDmp2EdxWVLlEmfzjDw-jOJNRQz3ofJgQx2PX2Zmc_uF1ZRzSZ4sPFv2wce.jpg?r=18e",
+    "id": 1348,
+    "title": "Haikyuu!!"
+},
+{
+    "description": "Second season of Haikyuu.",
+    "releaseDate": "2021-08-21T13:30:09",
+    "trailer": "",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
+    "nextEpDateID": 0,
+    "episodes": [
+        {
+            "id": 39012,
+            "number": 25.0,
+            "sub": 0
+        },
+        {
+            "id": 39010,
+            "number": 24.0,
+            "sub": 0
+        },
+        {
+            "id": 39009,
+            "number": 23.0,
+            "sub": 0
+        },
+        {
+            "id": 39008,
+            "number": 22.0,
+            "sub": 0
+        },
+        {
+            "id": 39007,
+            "number": 21.0,
+            "sub": 0
+        },
+        {
+            "id": 39006,
+            "number": 20.0,
+            "sub": 0
+        },
+        {
+            "id": 39005,
+            "number": 19.0,
+            "sub": 0
+        },
+        {
+            "id": 39004,
+            "number": 18.0,
+            "sub": 0
+        },
+        {
+            "id": 39003,
+            "number": 17.0,
+            "sub": 0
+        },
+        {
+            "id": 39002,
+            "number": 16.0,
+            "sub": 0
+        },
+        {
+            "id": 39001,
+            "number": 15.0,
+            "sub": 0
+        },
+        {
+            "id": 39000,
+            "number": 14.0,
+            "sub": 0
+        },
+        {
+            "id": 38999,
+            "number": 13.0,
+            "sub": 0
+        },
+        {
+            "id": 38998,
+            "number": 12.0,
+            "sub": 0
+        },
+        {
+            "id": 38997,
+            "number": 11.0,
+            "sub": 0
+        },
+        {
+            "id": 38996,
+            "number": 10.0,
+            "sub": 0
+        },
+        {
+            "id": 38995,
+            "number": 9.0,
+            "sub": 0
+        },
+        {
+            "id": 38994,
+            "number": 8.0,
+            "sub": 0
+        },
+        {
+            "id": 38993,
+            "number": 7.0,
+            "sub": 0
+        },
+        {
+            "id": 38992,
+            "number": 6.0,
+            "sub": 0
+        },
+        {
+            "id": 38991,
+            "number": 5.0,
+            "sub": 0
+        },
+        {
+            "id": 38990,
+            "number": 4.0,
+            "sub": 0
+        },
+        {
+            "id": 38989,
+            "number": 3.0,
+            "sub": 0
+        },
+        {
+            "id": 38988,
+            "number": 2.0,
+            "sub": 0
+        },
+        {
+            "id": 39011,
+            "number": 1.0,
+            "sub": 0
+        }
+    ],
+    "episodesCount": 25,
+    "label": null,
+    "favoriteID": 0,
+    "thumbnail": "https://www.themoviedb.org/t/p/w1066_and_h600_bestv2/2nx97imEpc9Cts46rh5J0aTQQNS.jpg",
+    "id": 1349,
+    "title": "Haikyuu!! Second Season"
+},
+{
+    "description": "The third season of Haikyuu!!",
+    "releaseDate": "2021-08-21T13:30:09",
+    "trailer": "",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
+    "nextEpDateID": 0,
+    "episodes": [
+        {
+            "id": 43237,
+            "number": 10.0,
+            "sub": 0
+        },
+        {
+            "id": 43238,
+            "number": 9.0,
+            "sub": 0
+        },
+        {
+            "id": 43239,
+            "number": 8.0,
+            "sub": 0
+        },
+        {
+            "id": 43240,
+            "number": 7.0,
+            "sub": 0
+        },
+        {
+            "id": 43241,
+            "number": 6.0,
+            "sub": 0
+        },
+        {
+            "id": 43242,
+            "number": 5.0,
+            "sub": 0
+        },
+        {
+            "id": 43243,
+            "number": 4.0,
+            "sub": 0
+        },
+        {
+            "id": 43244,
+            "number": 3.0,
+            "sub": 0
+        },
+        {
+            "id": 43245,
+            "number": 2.0,
+            "sub": 0
+        },
+        {
+            "id": 43246,
+            "number": 1.0,
+            "sub": 0
+        }
+    ],
+    "episodesCount": 10,
+    "label": null,
+    "favoriteID": 0,
+    "thumbnail": "https://3.bp.blogspot.com/-QIVt2_jKRn0/W-2etzmZfKI/AAAAAAAAAj4/kF7_u2_g2oE7v2CWs3RgNqGStyuZr_-BACLcBGAs/s1600/maxresdefault%2B%25281%2529.jpg",
+    "id": 1567,
+    "title": "Haikyuu!!: Karasuno Koukou VS Shiratorizawa Gakuen Koukou"
+},
+{
+    "description": "The fourth season of Haikyuu!!",
+    "releaseDate": "2021-08-21T13:30:09",
+    "trailer": "",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
+    "nextEpDateID": 0,
+    "episodes": [
+        {
+            "id": 39013,
+            "number": 13.0,
+            "sub": 0
+        },
+        {
+            "id": 39014,
+            "number": 12.0,
+            "sub": 0
+        },
+        {
+            "id": 39015,
+            "number": 11.0,
+            "sub": 0
+        },
+        {
+            "id": 39016,
+            "number": 10.0,
+            "sub": 0
+        },
+        {
+            "id": 39017,
+            "number": 9.0,
+            "sub": 0
+        },
+        {
+            "id": 39018,
+            "number": 8.0,
+            "sub": 0
+        },
+        {
+            "id": 39019,
+            "number": 7.0,
+            "sub": 0
+        },
+        {
+            "id": 39020,
+            "number": 6.0,
+            "sub": 0
+        },
+        {
+            "id": 39021,
+            "number": 5.0,
+            "sub": 0
+        },
+        {
+            "id": 39022,
+            "number": 4.0,
+            "sub": 0
+        },
+        {
+            "id": 39023,
+            "number": 3.0,
+            "sub": 0
+        },
+        {
+            "id": 39024,
+            "number": 2.0,
+            "sub": 0
+        },
+        {
+            "id": 39025,
+            "number": 1.0,
+            "sub": 0
+        }
+    ],
+    "episodesCount": 13,
+    "label": null,
+    "favoriteID": 0,
+    "thumbnail": "https://i0.wp.com/animeeverything.online/wp-content/uploads/2021/01/haikyuu-to-the-top-season-2-quotes.jpg?fit=1280%2C720&ssl=1",
+    "id": 1350,
+    "title": "Haikyuu!!: To the Top"
+},
+{
+    "description": "Second half of Haikyuu!!: To the Top.\r\n\r\n",
+    "releaseDate": "2021-08-21T13:30:09",
+    "trailer": "",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
+    "nextEpDateID": 0,
+    "episodes": [
+        {
+            "id": 43213,
+            "number": 12.0,
+            "sub": 0
+        },
+        {
+            "id": 43214,
+            "number": 11.0,
+            "sub": 0
+        },
+        {
+            "id": 43215,
+            "number": 10.0,
+            "sub": 0
+        },
+        {
+            "id": 43216,
+            "number": 9.0,
+            "sub": 0
+        },
+        {
+            "id": 43217,
+            "number": 8.0,
+            "sub": 0
+        },
+        {
+            "id": 43218,
+            "number": 7.0,
+            "sub": 0
+        },
+        {
+            "id": 43219,
+            "number": 6.0,
+            "sub": 0
+        },
+        {
+            "id": 43220,
+            "number": 5.0,
+            "sub": 0
+        },
+        {
+            "id": 43221,
+            "number": 4.0,
+            "sub": 0
+        },
+        {
+            "id": 43222,
+            "number": 3.0,
+            "sub": 0
+        },
+        {
+            "id": 43223,
+            "number": 2.0,
+            "sub": 0
+        },
+        {
+            "id": 43224,
+            "number": 1.0,
+            "sub": 0
+        }
+    ],
+    "episodesCount": 12,
+    "label": null,
+    "favoriteID": 0,
+    "thumbnail": "https://media.themoviedb.org/t/p/w1000_and_h563_face/2nx97imEpc9Cts46rh5J0aTQQNS.jpg",
+    "id": 1564,
+    "title": "Haikyuu!!: To the Top 2nd Season"
+},
+{
+    "description": "Kenma Kozume has never considered volleyball fun or thrilling: it is merely something he is good at. But now Nekoma High School's volleyball team has qualified for the Spring Nationals and prepares to battle their long-standing rivals—Karasuno. Now, Kenma has to analyze the most confounding and resilient team and lead Nekoma to victory against them. Moreover, he will play against his friend Shouyou Hinata, Karasuno's short but incredibly proficient middle blocker. Karasuno has never been able to beat Nekoma in practice matches. Even so, despite his usual indifference, Kenma feels a tinge of excitement at the prospect of facing Karasuno in a high-stakes official game with no do-overs. To advance to the semifinals and ultimately restore their team's former glory, Karasuno must find a way to overcome Kenma's brilliant strategy and defeat Nekoma in their own territory.",
+    "releaseDate": "2024-10-30T21:25:38",
+    "trailer": "",
+    "country": "Japan",
+    "status": "Completed",
+    "type": "Anime",
+    "nextEpDateID": 0,
+    "episodes": [
+        {
+            "id": 167126,
+            "number": 1.0,
+            "sub": 0
+        }
+    ],
+    "episodesCount": 1,
+    "label": null,
+    "favoriteID": 0,
+    "thumbnail": "https://media.themoviedb.org/t/p/w1000_and_h563_face/nqsLANIEa1h5lr7GPxWHjqbA26H.jpg",
+    "id": 9773,
+    "title": "Haikyuu!! Movie: Gomisuteba no Kessen - Haikyu!! Movie: The Dumpster Battle"
 }
