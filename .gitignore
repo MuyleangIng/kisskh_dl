@@ -1,16 +1,41 @@
-# Ignore Instagram folder
-instagram/
+# macOS
+.DS_Store
 
-# Ignore TikTok downloads
-tiktok_downloads/
-
-# Ignore TikTok videos
-tiktok_videos/
-
-# Ignore virtual environment
+# Python
+.venv/
 venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
 
-# Ignore video folder
+# Local environment files
+.env
+.env.*
+
+# Existing project output folders
+instagram/
+tiktok_downloads/
+tiktok_videos/
 video/
-
 downloaded-media/
+downloads/
+downloadss/
+telegram_downloads/
+telegram_session/
+
+# Telethon session files
+*.session
+*.session-journal
+
+# Downloaded media
+*.mp4
+*.mkv
+*.mov
+*.ts
+*.part
+*.crdownload
+*.tmp
+
+# Logs
+*.log

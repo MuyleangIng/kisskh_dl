@@ -5,7 +5,7 @@ import os
 from urllib.parse import urljoin
 
 # ────────────────────────────────────────────────
-m3u8_url = "https://stream.khanime.co/c/hlsplaylist/123024/d9dca46eUI2E04A/1080"
+m3u8_url = "https://t26.cdn2020.com/video/m3u8/2023/11/15/50aeadd1"
 
 headers = {
     "Referer": "https://khanime.co/",
